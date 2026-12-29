@@ -1,0 +1,5 @@
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/1vchyja6h34ty.css","style"]
+:HC["/",""]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/159l62ea8zjpo.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/3au1p04ze7-g9.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"species","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"rs4lkQU_QjDFNzRBZ4Mj5"}

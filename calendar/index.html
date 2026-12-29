@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="사단법인 뉴리프 월간 일정 달력, 예정 행사, 지난 강좌·현장 기록과 이 기기에 저장한 내 일정을 한 화면에서 확인합니다.">
+  <meta name="theme-color" content="#f9faf5">
+  <title>일정 | 사단법인 뉴리프</title>
+  <link rel="icon" type="image/webp" href="../site-assets/symbol.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="사단법인 뉴리프">
+  <meta property="og:title" content="일정과 현장 기록 | 사단법인 뉴리프">
+  <meta property="og:description" content="사단법인 뉴리프 월간 일정 달력, 예정 행사, 지난 강좌·현장 기록과 이 기기에 저장한 내 일정을 한 화면에서 확인합니다.">
+  <meta property="og:image" content="https://bang1lee.github.io/newleaf-homepage/site-assets/coast.webp">
+  <meta property="og:url" content="https://bang1lee.github.io/newleaf-homepage/calendar/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="일정과 현장 기록 | 사단법인 뉴리프">
+  <meta name="twitter:description" content="사단법인 뉴리프 월간 일정 달력, 예정 행사, 지난 강좌·현장 기록과 이 기기에 저장한 내 일정을 한 화면에서 확인합니다.">
+  <meta name="twitter:image" content="https://bang1lee.github.io/newleaf-homepage/site-assets/coast.webp">
+  <link rel="canonical" href="https://bang1lee.github.io/newleaf-homepage/calendar/">
+  <link rel="preload" as="font" type="font/woff2" href="../site-assets/pretendard-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../site-assets/pretendard-700.woff2" crossorigin>
+  <link rel="stylesheet" href="../site-assets/theme.css">
+  <link rel="stylesheet" href="./calendar.css">
+  <link rel="manifest" href="./app.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+</head>
+<body>
+  <a href="#content" class="skip">본문으로 바로가기</a>
+
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="../" aria-label="사단법인 뉴리프 홈">
+        <img src="../site-assets/logo-276.webp" srcset="../site-assets/logo-188.webp 188w, ../site-assets/logo-276.webp 276w, ../site-assets/logo.webp 650w" sizes="(max-width:420px) 96px, 126px" width="650" height="311" alt="사단법인 뉴리프">
+      </a>
+      <nav class="topnav" aria-label="일정 이동">
+        <a class="navlink" href="#past-archive">기록 색인</a>
+        <a class="navlink" href="../">홈으로</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <div class="wrap">
+      <header class="page-head">
+        <div class="head-grid">
+          <h1>일정과 현장 기록</h1>
+          <div class="head-aside">
+            <p>날짜를 눌러 해당 날의 공개 기록·예정 일정과 이 기기에 저장한 내 일정을 함께 확인하세요.</p>
+          </div>
+        </div>
+      </header>
+
+      <div class="calendar-layout">
+        <section class="calendar-panel" aria-labelledby="monthHeading">
+          <div class="month-bar">
+            <div class="month-nav">
+              <button type="button" id="prevMonth" class="month-btn" aria-label="이전 달">
+                <span aria-hidden="true">←</span>
+                <span>이전 달</span>
+              </button>
+              <button type="button" id="todayBtn" class="month-btn today-btn">오늘</button>
+              <button type="button" id="nextMonth" class="month-btn" aria-label="다음 달">
+                <span>다음 달</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <h2 id="monthHeading" class="month-heading" aria-live="polite">2026년 11월</h2>
+          </div>
+
+          <div class="calendar-legend" aria-label="달력 표식 안내">
+            <span class="legend-item"><i class="dot dot-public" aria-hidden="true"></i>공개 일정</span>
+            <span class="legend-item"><i class="dot dot-personal" aria-hidden="true"></i>내 일정 저장</span>
+          </div>
+
+          <div class="weekdays" aria-hidden="true">
+            <span class="sun">일</span>
+            <span>월</span>
+            <span>화</span>
+            <span>수</span>
+            <span>목</span>
+            <span>금</span>
+            <span class="sat">토</span>
+          </div>
+
+          <div id="calendarGrid" class="day-grid" role="group" aria-label="월간 날짜 선택"></div>
+          <noscript><p class="empty-inline">달력을 보려면 자바스크립트를 켜 주세요.</p></noscript>
+        </section>
+
+        <section id="day-detail" class="day-detail" aria-labelledby="dayDetailHeading" aria-live="polite">
+          <h2 id="dayDetailHeading" tabindex="-1">날짜 상세</h2>
+          <div id="dayDetailBody" class="day-detail-body"></div>
+        </section>
+      </div>
+
+      <div class="quick-band">
+        <section id="upcoming-events" class="quick-section" aria-labelledby="upcomingHeading">
+          <h2 id="upcomingHeading">예정 일정</h2>
+          <div id="upcomingList" class="quick-list"></div>
+        </section>
+
+        <section id="saved-shortcuts" class="quick-section" aria-labelledby="savedHeading">
+          <h2 id="savedHeading">저장한 날짜 바로가기</h2>
+          <div id="savedList" class="quick-list"></div>
+        </section>
+      </div>
+
+      <section id="past-archive" class="archive-section" aria-labelledby="pastArchiveHeading">
+        <div class="section-head">
+          <h2 id="pastArchiveHeading" tabindex="-1">날짜별 기록 색인</h2>
+          <p>연월과 날짜를 선택하면 위 달력의 해당 날짜와 상세 기록으로 이동합니다.</p>
+        </div>
+        <div id="archiveIndex" class="archive-index"></div>
+      </section>
+
+      <details class="device-settings">
+        <summary>휴대폰 알림 설정</summary>
+        <p>홈 화면에 추가한 뒤 기기 알림을 시험할 수 있습니다. 행사 시각에 맞춘 알림은 초대장의 일정 파일을 휴대폰 캘린더에 추가해 이용하세요.</p>
+        <button id="device-alert" type="button" class="month-btn" disabled>이 기기에서 알림 시험</button>
+        <p id="device-feedback" role="status"></p>
+      </details>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap footinner">
+      <div class="footbrand">
+        <img src="../site-assets/symbol-light.png" width="216" height="288" alt="">
+        <strong>사단법인 뉴리프</strong>
+      </div>
+      <a class="footlink" href="../">뉴리프 홈페이지</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./calendar.mjs"></script>
+  <script type="module" src="./device-alert.mjs"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "610278bb45b64162b3ece5bfbba40f10"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

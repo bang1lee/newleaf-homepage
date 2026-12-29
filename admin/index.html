@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="newleaf-static-host" content="1"><title>홈 편성 관리 | 사단법인 뉴리프</title><link rel="stylesheet" href="./editor.css">
+<header><a href="../#home"><img src="../site-assets/logo.webp" alt="사단법인 뉴리프 홈"></a></header>
+<main><h1>홈 편성 관리</h1>
+<form id="login"><label>관리자 키<input type="password" id="key" autocomplete="current-password" required></label><button>편성 불러오기</button></form>
+<section id="editor" hidden><p>단체 소개 아래에 보여줄 항목을 선택하세요. 목록의 위쪽부터 홈페이지에 표시됩니다.</p>
+<ol id="rows"></ol>
+<details><summary>새 강좌·소식 추가</summary>
+<form id="add"><label>제목<input name="title" maxlength="100" required></label><label>안내 문구<input name="caption" maxlength="150" placeholder="예: 강좌 · 생태 교육"></label><label>공개된 상세 페이지 주소<input name="href" required placeholder="https://newleaf.or.kr/…"></label><small>뉴리프 홈페이지 주소 또는 #camp 같은 목업 내부 링크</small><label>대표 사진<select name="image"></select></label><button>편성 목록에 추가</button></form></details>
+<div class="actions"><button id="preview">미리보기</button><button id="save">홈에 공개</button><button id="refresh">공개본 다시 읽기</button></div></section>
+<p id="status" role="status"></p>
+<dialog id="previewDialog"><div><strong>홈 미리보기</strong><button id="closePreview">닫기</button></div><iframe title="현재 편성의 홈 미리보기"></iframe></dialog>
+</main><script type="module" src="./editor.mjs"></script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "610278bb45b64162b3ece5bfbba40f10"}'></script><!-- End Cloudflare Web Analytics --></html>

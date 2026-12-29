@@ -1,0 +1,10 @@
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/1vchyja6h34ty.css","style"]
+:HC["/",""]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/159l62ea8zjpo.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/2w5r03_fz5azh.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/2qsa6tv6zqkdd.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/3h4laai7_s_34.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/1zjao6qa8vhlw.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/3l3pt-ad11ghn.css","style"]
+:HL["/newleaf-homepage/nature-lens/_next/static/chunks/2gn978vcntz7j.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"mobile","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"rs4lkQU_QjDFNzRBZ4Mj5"}

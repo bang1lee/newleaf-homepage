@@ -1,0 +1,7 @@
+@font-face{font-family:'New Leaf Sans';font-weight:400;font-display:swap;src:url(pretendard-400.woff2) format('woff2')}
+@font-face{font-family:'New Leaf Sans';font-weight:500;font-display:swap;src:url(pretendard-500.woff2) format('woff2')}
+@font-face{font-family:'New Leaf Sans';font-weight:700;font-display:swap;src:url(pretendard-700.woff2) format('woff2')}
+:root{
+  --paper:#f9faf5;--ink:#1b2921;--secondary:#455549;--rule:#bec7bb;--green:#285f43;--tint:#e4edda;--white:#fff;
+  font-family:"New Leaf Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
